@@ -1,0 +1,104 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins',sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(77, 240, 240);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+
+/* CARD IN DARK MODE */
+body.dark .card {
+    background: #111;
+    color: #fff;
+}
+
+/* CARD IN LIGHT MODE */
+.card{
+    width: 100%;
+    max-width: 700px;
+    background: rgb(22, 218, 232);
+    color: #fff;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+.search{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    align-content: center;
+}
+.search input{
+    border: 0;
+    outline: 0;
+    background:white;
+    color: #555;
+    padding: 15px;
+    height: 60px;
+    border-radius: 20px;
+    flex:1;
+    margin-right: 16px;
+    font-size: 18px;
+}
+.search button{
+    border: 0;
+    outline: 0;
+    background:white;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%; 
+    cursor: pointer;
+}
+.search button img {
+    width:40px ;
+}
+
+
+.container{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+.carte{
+    background: rgb(214, 216, 208);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-content: center;
+    border-radius: 20px;
+}
+
+.carte img{
+    width: 60px;
+}
+.carte p{
+    margin: auto;
+}
+
+.weather2 {
+    margin-top: 1rem;
+}
+
+.weather2 h1:first-child {
+    margin-top: -5px auto;
+    font-weight: 900;
+    font-size: 60px;
+}
+.materiel {
+    width: 20px;
+}
+.location{
+    display: flex;
+    justify-content: space-between;
+}
